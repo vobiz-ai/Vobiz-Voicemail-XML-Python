@@ -26,7 +26,8 @@ from pyngrok import ngrok, conf
 
 from voicemail_store import VoicemailStore
 
-load_dotenv(dotenv_path="../../.env")
+# Load the .env sitting next to this file, whatever the working directory is.
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
 
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 NGROK_AUTH_TOKEN = os.getenv("NGROK_AUTH_TOKEN", "")

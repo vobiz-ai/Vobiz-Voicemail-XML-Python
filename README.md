@@ -108,7 +108,7 @@ Two implementation details are worth knowing before you read the code. First, `G
    cp .env.example .env
    ```
 
-   Note that `server.py` loads its dotenv file from `../../.env` — the example was extracted from a multi-example workspace and kept that path. If you are running the repository standalone, either export the variables in your shell, or change the `load_dotenv` call at the top of `server.py` to `load_dotenv()` so it picks up the `.env` beside `server.py`. Every variable also has a working default, so the app starts with no configuration at all.
+   `server.py` resolves `.env` relative to its own location, so the file created above is read no matter which directory you start the server from. Every variable also has a working default, so the app starts with no configuration at all.
 
 5. **Start the app** and note the public URL it prints.
 
@@ -301,7 +301,7 @@ Further reading: [Record element reference](https://docs.vobiz.ai/xml/record) ·
 | `GET /voicemails/stats` returns `404 Voicemail not found` | Route ordering — `/voicemails/{vm_id}` was matched before the literal `/voicemails/stats` | Keep the `stats` route declared above the `{vm_id}` route in `server.py`, as it is now. |
 | Voicemail list is empty after a restart | The store is in memory only; `VoicemailStore` holds plain dictionaries | Expected for the example. Swap `VoicemailStore` for a database-backed implementation, keeping the same method surface. |
 | `Form data requires "python-multipart"` on the first webhook | Dependencies not installed, or installed into a different interpreter | Activate the virtual environment and re-run `pip install -r requirements.txt`. |
-| Values in `.env` appear to be ignored | `server.py` calls `load_dotenv(dotenv_path="../../.env")`, which does not resolve to the `.env` beside `server.py` | Export the variables in your shell, or change that call to `load_dotenv()`. |
+| Values in `.env` appear to be ignored | The `.env` was created somewhere other than beside `server.py`, or the process was started with the variables already set in the environment, which take precedence | Confirm `.env` sits next to `server.py`, or export the values explicitly before launching. |
 
 ## Security notes
 
