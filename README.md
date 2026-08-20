@@ -1,6 +1,6 @@
-# 02 — Voicemail / Leave a Message
+# Vobiz XML — Voicemail / Leave a Message
 
-Records a caller's voicemail message and notifies your system via two callbacks — one immediately when recording ends, and one when the MP3 file is ready to download.
+A runnable Python (FastAPI) sample app that uses Vobiz XML to record a caller's voicemail and notify your system via two callbacks — one immediately when recording ends, and one when the MP3 file is ready to download.
 
 ## Call Flow
 
@@ -70,3 +70,22 @@ python server.py
 - `<Speak>` — greeting message
 - `<Record maxLength action callbackUrl finishOnKey playBeep fileFormat>` — records caller audio
 - `<Hangup>` — ends the call
+
+---
+
+## Built by Team Vobiz
+
+[Vobiz](https://vobiz.ai) is a programmable voice & SIP-trunking platform for
+voice APIs, SIP trunking, and AI voice agents. This repository is built and
+maintained by the Vobiz team.
+
+**Maintainer:** Piyush Sahoo — [piyush@vobiz.ai](mailto:piyush@vobiz.ai) · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
+
+Questions, or want to talk through an integration? Open an issue on this repo,
+or reach out directly at [piyush@vobiz.ai](mailto:piyush@vobiz.ai).
+
+**Useful links:** [Docs](https://docs.vobiz.ai) · [API reference](https://docs.vobiz.ai/api-reference) · [Sign up](https://vobiz.ai)
+
+## License
+
+[MIT](./LICENSE) © Vobiz
