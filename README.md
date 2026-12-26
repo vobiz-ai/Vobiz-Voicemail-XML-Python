@@ -134,5 +134,3 @@ A voicemail box holds personal data: the caller's phone number, their voice, and
 ## License
 
 [MIT](./LICENSE) © Vobiz
-
-**Maintainer:** Piyush Sahoo · [LinkedIn](https://www.linkedin.com/in/piyush-s713/)
