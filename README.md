@@ -31,8 +31,8 @@ Give your Vobiz number a voicemail box: callers leave a message after the beep, 
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/Vobiz-Voicemail-XML-Python.git
-cd Vobiz-Voicemail-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-voicemail.git
+cd vobiz-xml-voicemail
 ```
 
 ### 2. Install the dependencies
@@ -120,14 +120,14 @@ A voicemail box holds personal data: the caller's phone number, their voice, and
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-voicemail-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Call queue with hold music and voicemail](https://github.com/vobiz-ai/Vobiz-Call-Queue-XML-Python): offer voicemail when no agent answers.
-- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/Vobiz-IVR-XML-Python): add a menu in front of the voicemail box.
+- [Call queue with hold music and voicemail](https://github.com/vobiz-ai/vobiz-xml-call-queue): offer voicemail when no agent answers.
+- [Multi-level IVR menu with VobizXML and Python](https://github.com/vobiz-ai/vobiz-xml-ivr): add a menu in front of the voicemail box.
 - [Record XML element: record calls and messages](https://www.vobiz.ai/docs/xml/record): every `<Record>` attribute.
 - [Speak XML element: read text aloud on a call](https://www.vobiz.ai/docs/xml/speak): every `<Speak>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Vobiz-Voicemail-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-voicemail/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
